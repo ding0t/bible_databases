@@ -9,3 +9,5 @@ __pycache__/
 env/
 venv/
 ENV/
+# OS
+.DS_Store
